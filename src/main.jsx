@@ -23,7 +23,7 @@ const projects = [
     type: "NLP · Machine Learning · Web Application",
     description: "A recruitment platform that compares candidate resumes with job descriptions, highlights missing skills, and helps recruiters discover relevant candidates.",
     stack: ["Python", "NLP", "Machine Learning", "React"],
-    link: "https://github.com/YOUR_GITHUB_USERNAME/REPOSITORY_NAME"
+    link: ""
   },
   {
     number: "02",
@@ -31,7 +31,7 @@ const projects = [
     type: "Full-Stack Web Application",
     description: "A role-based booking management application with separate user and admin workflows, backed by a relational database.",
     stack: ["Laravel", "PHP", "MySQL", "Bootstrap"],
-    link: "https://github.com/YOUR_GITHUB_USERNAME/REPOSITORY_NAME"
+    link: ""
   },
   {
     number: "03",
