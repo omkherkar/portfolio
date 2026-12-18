@@ -10,10 +10,10 @@ const profile = {
   name: "Om Kherkar",
   role: "Full-Stack Developer",
   location: "India",
-  email: "your.email@example.com",
+  email: "kherkarvivek@gmail.com",
   github: "https://github.com/omkherkar",
   linkedin: "https://www.linkedin.com/in/om-kherkar-02b97a294/",
-  resume: "/resume.pdf"
+  resume: "/"
 };
 
 const projects = [
