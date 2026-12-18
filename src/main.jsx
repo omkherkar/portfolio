@@ -11,8 +11,8 @@ const profile = {
   role: "Full-Stack Developer",
   location: "India",
   email: "your.email@example.com",
-  github: "https://github.com/YOUR_GITHUB_USERNAME",
-  linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/",
+  github: "https://github.com/omkherkar",
+  linkedin: "https://www.linkedin.com/in/om-kherkar-02b97a294/",
   resume: "/resume.pdf"
 };
 
