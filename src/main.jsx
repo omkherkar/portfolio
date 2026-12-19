@@ -13,7 +13,7 @@ const profile = {
   email: "kherkarvivek@gmail.com",
   github: "https://github.com/omkherkar",
   linkedin: "https://www.linkedin.com/in/om-kherkar-02b97a294/",
-  resume: "/"
+  resume: "https://drive.google.com/file/d/1fPrGV5CM_LyUNpf4xvEymVa1coGySvVp/view?usp=drivesdk"
 };
 
 const projects = [
@@ -23,7 +23,7 @@ const projects = [
     type: "NLP · Machine Learning · Web Application",
     description: "A recruitment platform that compares candidate resumes with job descriptions, highlights missing skills, and helps recruiters discover relevant candidates.",
     stack: ["Python", "NLP", "Machine Learning", "React"],
-    link: ""
+    link: "https://github.com/omkherkar/Bi-directional-job-fit-annalyser"
   },
   {
     number: "02",
@@ -39,13 +39,13 @@ const projects = [
     type: "Backend · Database · Web Development",
     description: "A content management application for creating and managing blog posts, with database-backed operations and a straightforward user experience.",
     stack: ["PHP", "MySQL", "JavaScript", "HTML/CSS"],
-    link: "https://github.com/YOUR_GITHUB_USERNAME/REPOSITORY_NAME"
+    link: ""
   }
 ];
 
 const skillGroups = [
   { icon: Code2, title: "Frontend", items: ["React.js", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Vite", "Three.js"] },
-  { icon: Terminal, title: "Backend", items: ["Node.js", "Express.js", "REST APIs", "Python"] },
+  { icon: Terminal, title: "Backend", items: ["Node.js","Next.js", "Express.js", "REST APIs", "Python"] },
   { icon: Database, title: "Databases", items: ["MongoDB", "SQL", "MySQL", "PostgreSQL"] },
   { icon: Layers3, title: "Tools & Concepts", items: ["Git", "GitHub", "Postman", "Authentication", "API Integration"] }
 ];
